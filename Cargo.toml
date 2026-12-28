@@ -1,0 +1,10 @@
+[package]
+name = "linkscout"
+version = "0.1.0"
+edition = "2021"
+description = "Find broken links in Markdown docs"
+license = "MIT"
+
+[dependencies]
+pulldown-cmark = { version = "0.9", default-features = false }
+ureq = "2"
